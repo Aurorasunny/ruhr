@@ -1,2 +1,2 @@
-neo4j:latest
+ghcr.io/astral-sh/uv:0.8.9
 
