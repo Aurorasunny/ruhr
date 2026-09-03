@@ -1,2 +1,2 @@
-minio:RELEASE.2024-12-18T13-15-44Z
+etcd:v3.5.25
 
