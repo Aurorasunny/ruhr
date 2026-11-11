@@ -1,2 +1,2 @@
-neo4j:2026.10.1
+t8y2/dbx:latest
 
