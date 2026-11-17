@@ -1,2 +1,2 @@
-t8y2/dbx:latest
+eclipse-temurin:8-jre-jammy
 
