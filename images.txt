@@ -1,2 +1,2 @@
-postgres-zhparser:17
+ghcr.nju.edu.cn/xinnan-tech/xiaozhi-esp32-server:server_latest
 
